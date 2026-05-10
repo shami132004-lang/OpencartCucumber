@@ -16,5 +16,5 @@ Feature: Login with Valid Credentials
 
     Examples: 
       | email                	    | password |
-      | pavanol@gmail.com 	      | tst123  |
+      | pavanol@gmail.com 	      | test123  |
       | ejii123@gmail.com | shami@08 |
